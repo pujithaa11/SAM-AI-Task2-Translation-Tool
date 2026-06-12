@@ -3,13 +3,13 @@
 **Intern:** Pujitha J | **Domain:** AI | **Batch:** June 2026
 
 ## 📌 Task Description
-Console-based translation tool supporting French, Spanish, and German as per SAM AI Technologies internship requirements.
+Console-based multilingual translation tool built as per SAM AI Technologies internship requirements.
 
 ## ⚙️ Features
 - Translates user input to selected language
-- Supports: French, Spanish, German
+- **Supported Languages**: Telugu, Hindi, Tamil, French, Spanish, German
 - Type `exit` to stop
-- Console-based interface
+- Console-based interface using Python
 
 ## 🚀 How to Run
 ```bash
